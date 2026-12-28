@@ -16,6 +16,12 @@ Building low-level networking tools, privilege-separated daemons, and local-firs
 | **Fault-Tolerant State** | Write-Ahead Logging (WAL), atomic transaction journals, reversible rollbacks, crash-safe persistence |
 | **Edge & Cross-Platform** | USB-C ADB compute offloading, BLE mesh routing, Windows WFP redirection, cross-platform network HALs |
 
+```mermaid
+flowchart LR
+    UI["User & Control Planes<br/>Web UI · Tauri · Ratatui · Iced"] --> IPC["Isolation & State<br/>SO_PEERCRED · PTY · WAL · USB-C ADB"]
+    IPC --> K["Kernel & Transport<br/>SO_MARK · rtnetlink · nftables · WFP · BLE"]
+```
+
 ---
 
 ## Flagship Systems
@@ -54,6 +60,15 @@ High-speed USB-C compute and local LLM inference offloader for Android devices.
 | **[Woderrise](https://github.com/JustPirate/Woderrise)** | `Rust` `Iced` `WAL` | Declarative Linux desktop configuration store streaming targeted assets via Git Trees / Fastly CDN with 4-phase atomic swaps, pre-flight backups, and 1-click LIFO rollbacks. |
 | **[Safent](https://github.com/JustPirate/Safent)** | `Flutter` `Dart` `BLE` | Offline-first emergency SOS companion that detects risk via device sensors and propagates encrypted distress packets peer-to-peer over Bluetooth Low Energy mesh. |
 
+<details>
+<summary><b>Selected Engineering Challenges Solved</b></summary>
+
+1. **Scoping `nftables` anti-leak without breaking host traffic (`JumpUp`)** — Disabling a WAN in consumer mode initially dropped unrelated OS traffic on that interface; scoped denied-interface drops to JumpUp's `SO_MARK` range (`0x1000..0xffff`) and filtered out link-local-only virtual interfaces (`veth*`/`br-*`).
+2. **`systemd` 262 `IFNAME=` omission & unmounted `save_dir` recovery (`JumpUp`)** — `systemd-networkd` v262 omits `IFNAME=` in `/run/systemd/netif/links/<ifindex>`, and early-boot mounts could hide torrent save paths; updated `NetDiscover` to parse `ADMIN_STATE`/`OPER_STATE` with `networkctl` namespace isolation and added `save_path_missing` auto-resume in `TorrentEngine`.
+3. **Preserving active connections during traffic steering (`Nexus Net`)** — Built Linux Netlink Table 100 policy routing and Windows WFP ALE redirection with a dead-man watchdog so flows shift interfaces without dropping live sessions.
+
+</details>
+
 ---
 
 ## Technical Stack
@@ -72,6 +87,13 @@ High-speed USB-C compute and local LLM inference offloader for Android devices.
 1. **Inspect the kernel boundary first** — Verify `ss`, `ip rule`, `nftables`, and `/proc` behavior directly before layering abstractions.
 2. **Design for least privilege and failure** — Keep daemons unprivileged, authenticate IPC peers (`SO_PEERCRED`), and back mutations with rollback journals.
 3. **Report only measured evidence** — Separate isolated `netns` gates from real-hardware runs and mark unverified targets explicitly as `NOT TESTED`.
+
+---
+
+## Currently
+
+- Repeating multi-run live hardware benchmarks (`E1` / `E1b` / `E3` / `E4`) and hardening `SO_PEERCRED` socket packaging for **JumpUp**.
+- Preparing upstream open-source contributions in Linux networking and BitTorrent tooling.
 
 ---
 
