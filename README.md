@@ -1,10 +1,30 @@
 <div align="center">
 
-# ⚓ JustPirate
+# ⚓ Vijaygovind Biju (`JustPirate`)
+
+**B.Tech Student at KTU · Systems Engineer & Low-Level Toolmaker**
 
 <a href="https://github.com/JustPirate">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Systems+Engineer+%26+Low-Level+Toolmaker;Building+Kernel+Network+Optimizers+in+Rust;Crafting+Autonomous+AI+Agent+Supervisors;Engineering+USB-C+Compute+Offloading" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3000&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Systems+Engineer+%26+Low-Level+Toolmaker;Multi-WAN+Linux+Networking+in+C%2B%2B20;Building+Kernel+Network+Optimizers+in+Rust;Crafting+Autonomous+AI+Agent+Supervisors" alt="Typing SVG" />
 </a>
+
+<p align="center">
+  <a href="https://vijaygovindbiju.github.io/portfolio/">
+    <img src="https://img.shields.io/badge/Portfolio-vijaygovindbiju.github.io-0B1120?style=flat&logo=githubpages&logoColor=white" alt="Portfolio" />
+  </a>
+  <a href="https://github.com/vijaygovindBiju">
+    <img src="https://img.shields.io/badge/GitHub-vijaygovindBiju-181717?style=flat&logo=github&logoColor=white" alt="GitHub vijaygovindBiju" />
+  </a>
+  <a href="https://github.com/JustPirate">
+    <img src="https://img.shields.io/badge/GitHub-JustPirate-181717?style=flat&logo=github&logoColor=white" alt="GitHub JustPirate" />
+  </a>
+  <a href="https://www.linkedin.com/in/vijaygovind-biju-273b17347">
+    <img src="https://img.shields.io/badge/LinkedIn-Vijaygovind_Biju-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="mailto:vijaygovindbiju@gmail.com">
+    <img src="https://img.shields.io/badge/Email-vijaygovindbiju%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+</p>
 
 <p align="center">
   <a href="https://github.com/JustPirate?tab=repositories&q=&type=&language=rust">
@@ -27,18 +47,20 @@
 
 ### 💻 `justpirate@kernel:~$ neofetch`
 
+I'm **Vijaygovind Biju** (`@JustPirate` / `@vijaygovindBiju`), a B.Tech student at **APJ Abdul Kalam Technological University (KTU)** building systems software from the kernel up — Linux networking, C++20, Rust, Wayland/Hyprland tooling, and local-first AI infrastructure.
+
 ```ansi
-[1;36m        _..._[0m            [1;35mjustpirate[0m@[1;32mship[0m
-[1;36m      ./     \.[0m          [2m---------------------------------------[0m
-[1;36m     /  (o) (o) \[0m        [1;33mOS[0m: Linux (Hyprland / Wayland)
-[1;36m    /     (_)     \[0m      [1;33mKernel[0m: 6.x Low-Latency Linux
-[1;36m   /   .-*"""*-..  \[0m     [1;33mUptime[0m: Sailing the Digital Seas 24/7
-[1;36m  |   /  _   _  \   |[0m    [1;33mRole[0m: Systems Programming & AI Agent Infrastructure
-[1;36m  |  |  (x) (x)  |  |[0m    [1;33mPrimary Stack[0m: Rust · Linux Netlink · nftables · WFP
-[1;36m   \  \    ^    /  /[0m     [1;33mLanguages[0m: Rust · C/C++ · Python · Dart · TypeScript
-[1;36m    \  \  ===  /  /[0m      [1;33mSpecialties[0m: Kernel Policy Routing · PTY · USB-C IPC
-[1;36m     \  `-----`  /[0m       [1;33mPhilosophy[0m: "Understand raw kernel APIs first."
-[1;36m      `-.......-`[0m        [1;33mShell & Editor[0m: zsh + Neovim
+ [1;36m        _..._ [0m             [1;35mjustpirate [0m@ [1;32mship [0m
+ [1;36m      ./     \. [0m           [2m--------------------------------------- [0m
+ [1;36m     /  (o) (o) \ [0m         [1;33mOS [0m: Arch Linux (Hyprland / Wayland)
+ [1;36m    /     (_)     \ [0m       [1;33mEducation [0m: B.Tech @ KTU
+ [1;36m   /   .-*"""*-..  \ [0m      [1;33mAccounts [0m: @JustPirate · @vijaygovindBiju
+ [1;36m  |   /  _   _  \   | [0m     [1;33mRole [0m: Systems Programming & AI Agent Infrastructure
+ [1;36m  |  |  (x) (x)  |  | [0m     [1;33mPrimary Stack [0m: C++20 · Rust · Linux Netlink · nftables
+ [1;36m   \  \    ^    /  / [0m      [1;33mLanguages [0m: C/C++ · Rust · Python · Dart · TypeScript
+ [1;36m    \  \  ===  /  / [0m       [1;33mSpecialties [0m: Policy Routing · SO_MARK · PTY · USB-C IPC
+ [1;36m     \  `-----`  / [0m        [1;33mPhilosophy [0m: "Understand raw kernel APIs first."
+ [1;36m      `-.......-` [0m         [1;33mShell & Editor [0m: zsh + Neovim
 ```
 
 ---
@@ -47,6 +69,7 @@
 
 | Project | Focus | Architecture Highlights |
 | :--- | :--- | :--- |
+| **[🌊 JumpUp](https://github.com/JustPirate/Jumpup)** | Multi-WAN BitTorrent Client (C++20) | Aggregates Ethernet, Wi-Fi, USB tether & 4G/5G without a VPN/VPS via `SO_MARK`, Linux Policy-Based Routing, `rtnetlink`, `nftables` anti-leak, `SO_PEERCRED` nethelper IPC, and embedded Web UI. |
 | **[🎯 Nexus Net (`nexius`)](https://github.com/JustPirate/nexius)** | Kernel Gaming Route Optimizer | Linux Netlink Table 100 & Windows WFP app redirection without dropping connections, 30-sample sliding window telemetry, and dead-man fail-safe watchdog. |
 | **[🤖 AgentControll](https://github.com/JustPirate/AgentControll)** | Local-First Supervisor for AI Agents | Control plane for Claude Code, Antigravity, and Devin CLI with multi-account isolation, automated quota failover, and ANSI PTY streaming. |
 | **[⚡ PocketBridge](https://github.com/JustPirate/PocketBridge)** | USB-C Coprocessor & AI Offloader | Distributes compute from Linux laptops to attached Android phones over high-speed USB-C ADB localhost socket links. |
@@ -131,5 +154,7 @@
 ---
 
 <div align="center">
-  <sub>Sailing the digital seas with precision · <b><a href="https://github.com/JustPirate">JustPirate</a></b></sub>
+
+[Portfolio](https://vijaygovindbiju.github.io/portfolio/) &nbsp;·&nbsp; [GitHub (@vijaygovindBiju)](https://github.com/vijaygovindBiju) &nbsp;·&nbsp; [GitHub (@JustPirate)](https://github.com/JustPirate) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/vijaygovind-biju-273b17347) &nbsp;·&nbsp; [Email](mailto:vijaygovindbiju@gmail.com)
+
 </div>
