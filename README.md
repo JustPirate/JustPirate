@@ -3,7 +3,7 @@
 **B.Tech Student at KTU · Systems & Linux Networking Engineer**  
 Building low-level networking tools, privilege-separated daemons, and local-first systems software in **C++20** and **Rust**.
 
-[vijaygovindbiju@gmail.com](mailto:vijaygovindbiju@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/vijaygovind-biju-273b17347) &nbsp;·&nbsp; [Portfolio](https://vijaygovindbiju.github.io/portfolio/) &nbsp;·&nbsp; [GitHub (@JustPirate)](https://github.com/JustPirate) &nbsp;·&nbsp; [GitHub (@vijaygovindBiju)](https://github.com/vijaygovindBiju)
+[vijaygovindbiju@gmail.com](mailto:vijaygovindbiju@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/vijaygovind-biju-273b17347) &nbsp;·&nbsp; [Portfolio](https://justpirate.github.io/portfolio/) &nbsp;·&nbsp; [GitHub (@JustPirate)](https://github.com/JustPirate) &nbsp;·&nbsp; [X (@VijaygovindBiju)](https://x.com/VijaygovindBiju)
 
 ---
 
@@ -14,11 +14,11 @@ Building low-level networking tools, privilege-separated daemons, and local-firs
 | **Linux Networking** | `SO_MARK` socket steering, Policy-Based Routing (`ip rule` / `rtnetlink`), `nftables` anti-leak rules, `MPTCP` |
 | **Privilege Separation** | Unprivileged daemons, `SO_PEERCRED`-verified `AF_UNIX` helpers, Polkit fallbacks, PTY & D-Bus control planes |
 | **Fault-Tolerant State** | Write-Ahead Logging (WAL), atomic transaction journals, reversible rollbacks, crash-safe persistence |
-| **Edge & Cross-Platform** | USB-C ADB compute offloading, BLE mesh routing, Windows WFP redirection, cross-platform network HALs |
+| **Edge & Cross-Platform** | USB AOA 2.0 & LAN compute offloading, BLE mesh routing, Windows WFP redirection, cross-platform network HALs |
 
 ```mermaid
 flowchart LR
-    UI["User & Control Planes<br/>Web UI · Tauri · Ratatui · Iced"] --> IPC["Isolation & State<br/>SO_PEERCRED · PTY · WAL · USB-C ADB"]
+    UI["User & Control Planes<br/>Web UI · Tauri · Ratatui · Iced"] --> IPC["Isolation & State<br/>SO_PEERCRED · PTY · WAL · USB AOA 2.0"]
     IPC --> K["Kernel & Transport<br/>SO_MARK · rtnetlink · nftables · WFP · BLE"]
 ```
 
@@ -45,11 +45,11 @@ Local-first supervisor and terminal control plane for autonomous coding agents.
 - **Problem:** Running multiple CLI coding agents across accounts lacks unified lifecycle control, quota visibility, and auditability.
 - **Architecture:** Supervises agent processes with raw PTY stream emulation, isolated multi-account profiles, automated quota failover, and an append-only SQLite audit log.
 
-### [PocketBridge](https://github.com/JustPirate/PocketBridge) &nbsp;·&nbsp; `Rust` `C++` `Kotlin` `USB-C ADB`
-High-speed USB-C compute and local LLM inference offloader for Android devices.
+### [PocketBridge](https://github.com/JustPirate/PocketBridge) &nbsp;·&nbsp; `Rust` `C++` `Kotlin` `USB AOA 2.0`
+Zero-ADB wired USB AOA 2.0 and authenticated LAN compute and local LLM inference offloader for Android devices.
 
 - **Problem:** Idle mobile NPUs and GPUs sit unused while host laptops run local inference or compute workloads.
-- **Architecture:** Bridges Linux hosts to attached Android devices over USB-C ADB localhost sockets to offload GGUF and compute tasks with zero cloud dependency.
+- **Architecture:** Bridges Linux hosts to paired Android devices over USB AOA 2.0 and authenticated LAN (`mDNS` + `HMAC-SHA256` + `AndroidKeyStore`) to offload GGUF and compute tasks (`ggml-rpc` tunnel + Ollama-compatible gateway) with zero cloud dependency.
 
 ---
 
@@ -110,5 +110,5 @@ High-speed USB-C compute and local LLM inference offloader for Android devices.
 ---
 
 <div align="center">
-  <sub>Authored and maintained across <b>@JustPirate</b> and <b>@vijaygovindBiju</b></sub>
+  <sub>Authored and maintained by <b>Vijaygovind Biju (@JustPirate)</b></sub>
 </div>
