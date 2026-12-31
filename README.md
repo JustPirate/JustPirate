@@ -3,7 +3,7 @@
 **B.Tech Student at KTU · Systems & Linux Networking Engineer**  
 Building low-level networking tools, privilege-separated daemons, and local-first systems software in **C++20** and **Rust**.
 
-[vijaygovindbiju@gmail.com](mailto:vijaygovindbiju@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/vijaygovind-biju-273b17347) &nbsp;·&nbsp; [Portfolio](https://justpirate.github.io/portfolio/) &nbsp;·&nbsp; [GitHub (@JustPirate)](https://github.com/JustPirate) &nbsp;·&nbsp; [X (@VijaygovindBiju)](https://x.com/VijaygovindBiju)
+[vijaygovindbiju@gmail.com](mailto:vijaygovindbiju@gmail.com) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/vijaygovind-biju) &nbsp;·&nbsp; [Portfolio](https://justpirate.github.io/portfolio/) &nbsp;·&nbsp; [GitHub (@JustPirate)](https://github.com/JustPirate) &nbsp;·&nbsp; [X (@VijaygovindBiju)](https://x.com/VijaygovindBiju)
 
 ---
 
